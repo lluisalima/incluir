@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Incluir — Guias práticos sobre autismo para pais e professores</title>
+  <meta name="description" content="Guias práticos e diretos sobre crianças autistas: crises, aprendizado, hiperfoco, jogos, telas e escola. Validados por educadora da rede municipal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Incluir</a>
+      <nav class="site-nav">
+        <a href="#guias">Guias</a>
+        <a href="#categorias">Temas</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <p class="hero-eyebrow">Autismo na vida real</p>
+        <h1 class="hero-title">O que fazer quando<br />ninguém te ensinou o que fazer.</h1>
+        <p class="hero-sub">
+          Guias práticos e diretos sobre crianças autistas — escritos em linguagem simples,
+          organizados pela situação que você está vivendo, e revisados por quem trabalha
+          todos os dias com essas crianças na rede pública.
+        </p>
+        <div class="hero-trilhas">
+          <a href="#guias" class="trilha-btn" data-trilha="pais">
+            <span class="trilha-label">Sou pai, mãe ou responsável</span>
+            <span class="trilha-desc">Crises, telas, jogos e como entender seu filho</span>
+          </a>
+          <a href="#guias" class="trilha-btn" data-trilha="professores">
+            <span class="trilha-label">Sou professor(a)</span>
+            <span class="trilha-desc">Sala de aula, adaptações e por onde começar</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUSCA -->
+    <section class="search-section">
+      <div class="container">
+        <div class="search-box">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input type="search" id="searchInput" placeholder="Busque: crise, celular, hiperfoco, jogos…" aria-label="Buscar guias" />
+        </div>
+        <div class="search-hint" id="searchHint"></div>
+      </div>
+    </section>
+
+    <!-- GUIAS -->
+    <section class="section" id="guias">
+      <div class="container">
+        <div class="section-head">
+          <h2>Guias</h2>
+          <p class="section-sub" id="guiasCount"></p>
+        </div>
+        <div class="guides-list" id="guidesList"></div>
+      </div>
+    </section>
+
+    <!-- CATEGORIAS -->
+    <section class="section section-alt" id="categorias">
+      <div class="container">
+        <div class="section-head">
+          <h2>Temas</h2>
+          <p class="section-sub">Novos guias são publicados por tema, sempre com revisão de quem vive a prática.</p>
+        </div>
+        <div class="categories-grid" id="categoriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="section" id="sobre">
+      <div class="container container-narrow">
+        <div class="section-head">
+          <h2>Por que este portal existe</h2>
+        </div>
+        <div class="prose">
+          <p>
+            Existe muito conteúdo sobre autismo na internet. O que falta é conteúdo organizado
+            pela situação que você está vivendo agora — a crise no supermercado, o aluno que
+            chegou sem aviso, a dúvida sobre o celular — em vez de organizado pela teoria médica.
+          </p>
+          <p>
+            O Incluir nasceu da escuta de uma coordenadora pedagógica da rede municipal de
+            Belo Horizonte, que todos os anos atende dezenas de crianças autistas e ouve as
+            mesmas perguntas de pais e professores. Cada guia publicado aqui passa pela revisão
+            de quem conhece a realidade da escola pública brasileira — sem jargão, sem culpa,
+            sem conteúdo pago escondido.
+          </p>
+          <p class="prose-note">
+            Este portal não substitui acompanhamento médico, psicológico ou terapêutico.
+            É um ponto de partida prático — e sempre aponta quando é hora de buscar ajuda profissional.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="logo footer-logo">Incluir</span>
+        <p class="footer-tag">Guias práticos sobre autismo, validados por quem vive a prática.</p>
+      </div>
+      <p class="footer-meta">Conteúdo gratuito · Feito com cuidado em Belo Horizonte e São Paulo</p>
+    </div>
+  </footer>
+
+  <script src="conteudo.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
